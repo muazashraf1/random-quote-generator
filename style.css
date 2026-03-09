@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    background-image: url(./Assests/pexels-sevenstormphotography-704767.jpg);
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.box{
+    /* height: 180px; */
+    width:45%; 
+    border: 2px solid rgb(192, 190, 190);
+    border-radius: 20px;
+    /* background-color: aquamarine; */
+    background: rgba(12, 234, 175, 0.913);
+    backdrop-filter: blur(3px);
+    box-shadow: 0px 0px 100px 10px black;
+    padding: 20px;
+
+}
+
+.box h1 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(44, 44, 44);
+    text-align: center;
+    padding-top: 10px;
+}
+
+#gnrt-btn {
+    font-size: 18px;
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 13px 10px 10px 210px;
+    background-color: rgb(183, 109, 252);
+}
